@@ -8,7 +8,6 @@
 
 <p align="center">
   <a href="https://tsaaguur.mn">tsaaguur.mn</a> ·
-  <a href="https://ui.tsaaguur.mn">ui.tsaaguur.mn</a> ·
   <a href="https://github.com/tsaaguur/ui">@tsaaguur/ui</a>
 </p>
 
@@ -25,7 +24,7 @@ Ulaanbaatar.
 
 | Repository | What it is |
 |---|---|
-| [`ui`](https://github.com/tsaaguur/ui) | **@tsaaguur/ui**, our own React UI library: design tokens, 115 hand-drawn SVG icons, animated topic pictograms, inputs, navigation, feedback, data display, surfaces and a story board. Next.js 16, Tailwind v4, TypeScript. Documented at [ui.tsaaguur.mn](https://ui.tsaaguur.mn). Public. |
+| [`ui`](https://github.com/tsaaguur/ui) | **@tsaaguur/ui**, our own React UI library: design tokens, 115 hand-drawn SVG icons, animated topic pictograms, inputs, navigation, feedback, data display, surfaces and a story board. Next.js 16, Tailwind v4, TypeScript. Public. |
 | `tsaaguur` | The product: the tsaaguur.mn web client and API. Private. |
 | `lab` | The design lab where the product is rebuilt on the library. Private. |
 
